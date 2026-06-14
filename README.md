@@ -1,4 +1,4 @@
-# 🔌 IoT & Electronics
+# 🔌 IoT y Electrónica
 
 Repositorio dedicado al diseño, desarrollo y experimentación con dispositivos electrónicos conectados.
 
